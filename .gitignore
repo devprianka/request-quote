@@ -1,0 +1,9 @@
+<<<<<<< HEAD
+.env
+=====
+.vercel
+<<<<<<< HEAD
+>>>>>>> cb0055a (Initial commit)
+=======
+.env
+>>>>>>> 9af74b6 (Ignore .env to remove secret)
